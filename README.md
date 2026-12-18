@@ -61,17 +61,31 @@ I'm a Computer Science and Engineering student passionate about building softwar
 
 ### GitHub Activity
 
+
 <p align="center">
-  <img src="https://ghchart.rshah.org/2196F3/abid-tech" alt="GitHub Contribution Graph" width="100%" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abid-tech&theme=github_dark"
+    alt="GitHub Profile Summary"
+    width="100%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abid-tech&show_icons=true&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abid-tech&layout=compact&hide_border=true" height="165" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=abid-tech&show_icons=true&hide_border=true&theme=github_dark"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abid-tech&layout=compact&hide_border=true&theme=github_dark"
+    height="165"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abid-tech&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=abid-tech&theme=github-dark-blue&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
@@ -79,4 +93,9 @@ I'm a Computer Science and Engineering student passionate about building softwar
 <p align="center">
   <i>Always learning, building, and exploring new technologies.</i>
 </p>
+
+
+
+
+
 
